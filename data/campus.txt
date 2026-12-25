@@ -1,0 +1,12 @@
+# id|name|building|floor|kind
+cs_classrooms|5th-floor classrooms|blackwood|5|classroom
+cs_office_a|5th-floor office A|blackwood|5|office
+cs_office_b|5th-floor office B|blackwood|5|office
+cs_hall|5th-floor hall|blackwood|5|hall
+cs_labs|4th-floor computer labs|blackwood|4|lab
+blackwood_cafeteria|Blackwood cafeteria|blackwood|0|cafeteria
+blackwood_entrance|Blackwood entrance|blackwood|0|entrance
+main_labs|Main Building computer lab|main|3|lab
+main_cafeteria|Main Building cafeteria|main|0|cafeteria
+main_entrance_1|Main Building entrance 1|main|0|entrance
+main_entrance_2|Main Building entrance 2|main|0|entrance

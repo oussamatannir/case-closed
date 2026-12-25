@@ -1,0 +1,119 @@
+# Every person in this file is fictional.
+# id|role|can be guilty|name
+p1|doctor|never|Prof. Edmund Harrow
+p2|doctor|never|Prof. Ingrid Solvang
+p3|doctor|never|Prof. Desmond Achebe
+p4|doctor|never|Dr. Matilda Quill
+p5|doctor|never|Dr. Rowan Thackeray
+p6|doctor|never|Dr. Priya Venkatesan
+p7|doctor|never|Dr. Tobias Lindqvist
+p8|doctor|never|Dr. Celeste Marchetti
+p9|doctor|never|Dr. Hugo Beaumont
+p10|doctor|never|Dr. Akiko Morishita
+p11|doctor|never|Dr. Fergus Drummond
+p12|doctor|never|Dr. Beatriz Carvalho
+p13|ga|never|Imogen Fairweather
+p14|ga|never|Declan Rourke
+p15|ga|culprit_allowed|Vera Kowalczyk
+p16|ga|culprit_allowed|Silas Pemberton
+p17|ga|culprit_allowed|Juno Castellane
+p18|ga|never|Anselm Weiss
+p19|ga|never|Odette Lachance
+p20|ga|culprit_allowed|Percival Stroud
+p21|ga|never|Marisol Quintero
+p22|ga|never|Kenji Watanabe
+p23|ga|never|Thea Blackburn
+p24|ga|culprit_allowed|Lorcan Fitzgerald
+p25|ga|never|Saskia de Vries
+p26|ga|never|Emeka Okonkwo
+p27|ga|culprit_allowed|Harriet Wren
+p28|ga|culprit_allowed|Mateo Villanueva
+p29|ga|never|Philippa Crane
+p30|ga|never|Dmitri Volkov
+p31|ga|culprit_allowed|Yuki Hoshino
+p32|ga|never|Bastian Krause
+p33|ga|culprit_allowed|Eleanor Voss
+p34|ga|culprit_allowed|Rafael Montoya
+p35|ga|never|Greta Nyberg
+p36|ga|never|Callum Ashby
+p37|ga|culprit_allowed|Isolde Merrick
+p38|student|eligible|Felix Hawthorne
+p39|student|eligible|Clara Winslow
+p40|student|eligible|Jonah Pike
+p41|student|eligible|Mei Tanaka
+p42|student|eligible|Oliver Grimshaw
+p43|student|eligible|Freya Lund
+p44|student|eligible|Marcus Bellamy
+p45|student|eligible|Ivy Sinclair
+p46|student|eligible|Arjun Mehta
+p47|student|eligible|Rosalind Frost
+p48|student|eligible|Theo Vance
+p49|student|eligible|Nina Petrova
+p50|student|eligible|Caleb Thorne
+p51|student|eligible|Lucia Ferraro
+p52|student|eligible|Wesley Crowe
+p53|student|eligible|Astrid Holm
+p54|student|eligible|Damian Locke
+p55|student|eligible|Pearl Whitcombe
+p56|student|eligible|Kofi Mensah
+p57|student|eligible|Sienna Marlowe
+p58|student|eligible|Elliot Rusk
+p59|student|eligible|Emi Kobayashi
+p60|student|eligible|Jasper Quayle
+p61|student|eligible|Violet Ashdown
+p62|student|eligible|Nikolai Sorokin
+p63|student|eligible|Ruby Larkspur
+p64|student|eligible|Diego Navarro
+p65|student|eligible|Maeve Gallagher
+p66|student|eligible|Simon Prewitt
+p67|student|eligible|Elise Fontaine
+p68|student|eligible|Hector Rosales
+p69|student|eligible|Cora Penhallow
+p70|student|eligible|August Brandt
+p71|student|eligible|Leona Fairchild
+p72|student|eligible|Miles Corrigan
+p73|student|eligible|Tamsin Oakes
+p74|student|eligible|Ravi Chandran
+p75|student|eligible|Adele Rousseau
+p76|student|eligible|Conrad Vale
+p77|student|eligible|Phoebe Lister
+p78|student|eligible|Ezra Kingsley
+p79|student|eligible|Bianca Moretti
+p80|student|eligible|Gideon Marsh
+p81|student|eligible|Linnea Ekström
+p82|student|eligible|Otis Redfern
+p83|student|eligible|Carmen Ibarra
+p84|student|eligible|Quentin Dray
+p85|student|eligible|Sylvie Archambault
+p86|student|eligible|Tomas Novak
+p87|student|eligible|Wren Holloway
+p88|student|eligible|Amara Nwosu
+p89|student|eligible|Barnaby Finch
+p90|student|eligible|Delphine Mercer
+p91|student|eligible|Ivo Zelenka
+p92|student|eligible|Georgia Pell
+p93|student|eligible|Roman Castile
+p94|student|eligible|Mabel Thornbury
+p95|student|eligible|Stellan Berg
+p96|student|eligible|Ines Figueroa
+p97|student|eligible|Archie Dunmore
+p98|student|eligible|Kaya Lindgren
+p99|student|eligible|Lionel Graves
+p100|student|eligible|Esme Radcliffe
+p101|student|eligible|Pavel Dvorak
+p102|student|eligible|Tilda Beckett
+p103|student|eligible|Nolan Sharpe
+p104|student|eligible|Rhea Kapoor
+p105|student|eligible|Cyrus Blythe
+p106|student|eligible|Margot Delacroix
+p107|student|eligible|Finn O'Malley
+p108|student|eligible|Zora Whitfield
+p109|student|eligible|Everett Knox
+p110|student|eligible|Dahlia Prescott
+p111|student|eligible|Soren Aagaard
+p112|student|eligible|Winnie Cho
+p113|student|eligible|Leander Fox
+p114|student|eligible|Beatrix Holt
+p115|student|eligible|Malcolm Yates
+p116|student|eligible|Opal Sutherland
+p117|student|eligible|Victor Strand

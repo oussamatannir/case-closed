@@ -1,0 +1,29 @@
+# built output
+.build/
+.build-windows/
+bin/
+obj/
+demo/
+visual/web/
+visual/bin/
+visual/obj/
+Evidence Room/
+node_modules/
+*.exe
+*.pdb
+*.log
+
+# local play data and settings
+*.sav
+.env
+.env.*
+!.env.example
+
+# editors and systems
+.vs/
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
