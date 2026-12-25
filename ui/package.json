@@ -1,0 +1,14 @@
+{
+  "name": "case-closed-ui",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Interface for the Case Closed detective game",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node tests/play.mjs",
+    "test:engine": "node tests/demo-matches-engine.mjs"
+  },
+  "dependencies": { "three": "0.188.0" },
+  "devDependencies": { "esbuild": "0.28.2", "playwright-core": "^1.50.0" }
+}
