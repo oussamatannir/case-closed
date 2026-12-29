@@ -97,11 +97,7 @@ The last one plays the same random moves through the Mercury engine and the brow
 
 ## Credits
 
-This began as a four-person university project for a programming languages course. I am [Oussama Tannir](https://github.com/oussamatannir). My part of the original engine was the world module (`src/world.m`): the people, places, times and walking distances the other modules reason about. The 2026 interface, browser version and their tests came later.
-
-All people and places in the game are fictional. The interface uses [three.js](https://threejs.org/docs/) and the fonts [Sofia Sans Condensed](https://fonts.google.com/specimen/Sofia+Sans+Condensed), [Special Elite](https://fonts.google.com/specimen/Special+Elite), [Courier Prime](https://fonts.google.com/specimen/Courier+Prime) and [Reenie Beanie](https://fonts.google.com/specimen/Reenie+Beanie). Their licences are in [ui/THIRD-PARTY-NOTICES.txt](ui/THIRD-PARTY-NOTICES.txt), and those of the Mercury runtime are in [licenses/](licenses/).
-
-There is no open-source licence yet. You are welcome to read the code, but please ask before reusing it.
+Made by [Oussama Tannir](https://github.com/oussamatannir). Please ask before reusing the code.
 
 ## More
 
