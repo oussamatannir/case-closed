@@ -105,4 +105,5 @@ Made by [Oussama Tannir](https://github.com/oussamatannir).
 - [How-to recipes](docs/HOW-TO.md): install, run, test, add a case, fix common problems
 - [Architecture](docs/ARCHITECTURE.md): the parts, the data between them, and why
 - [Security](SECURITY.md): how to report a problem privately
+- [MIT licence](LICENSE): free to use, change and share
 - [Mercury documentation](https://mercurylang.org/documentation/documentation.html)
