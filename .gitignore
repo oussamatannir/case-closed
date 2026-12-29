@@ -15,6 +15,8 @@ node_modules/
 
 # local play data and settings
 *.sav
+*.save
+ccsav*.tmp
 .env
 .env.*
 !.env.example
