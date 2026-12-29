@@ -55,7 +55,7 @@ There is also a Windows app: see [visual/README.md](visual/README.md).
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
   subgraph Mercury engine
     G[Generator] --> D{Exactly one<br>possible culprit?}
     D -- no, try again --> G
