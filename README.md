@@ -97,7 +97,7 @@ The last one plays the same random moves through the Mercury engine and the brow
 
 ## Credits
 
-Made by [Oussama Tannir](https://github.com/oussamatannir). Please ask before reusing the code.
+Made by [Oussama Tannir](https://github.com/oussamatannir).
 
 ## More
 
